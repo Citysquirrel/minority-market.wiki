@@ -2,7 +2,7 @@
 
 ## Team
 * [Members](./Members)
-* [Rules](./Team-Rules)
+* [Rules](./Rules)
 * [Tech Stacks](./Tech-Stacks)
 
 ## Plan
