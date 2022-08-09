@@ -8,7 +8,7 @@
 ## Plan
 
 * [Requirements](./Requirements)
-* [Wireframe](./Wireframe)
+* [Prototype](./Prototype)
 
 ## Server
 
